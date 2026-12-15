@@ -767,3 +767,8 @@ Source: <https://kolbi.cz/blog/2019/01/27/register-a-portable-browser-and-make-i
 [![Stargazers over time](https://starchart.cc/awesome-windows11/windows11.svg)](https://starchart.cc/awesome-windows11/windows11)
 
 <div align='center'><a href='https://www.websitecounterfree.com'><img src='https://www.websitecounterfree.com/c.php?d=9&id=55314&s=1' border='0' alt='Free Website Counter'></a><br / ><small><a href='https://www.websitecounterfree.com' title="Free Website Counter">Free Website Counter</a></small></div>
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — protect third-party Windows tweak scripts you redistribute ([Gallery module](https://www.powershellgallery.com/packages/PowerShellProObfuscator)).
+
