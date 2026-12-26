@@ -130,6 +130,8 @@ https://github.com/abbodi1406/KMS_VL_ALL_AIO
 <br>
 <img width=20px src="https://raw.githubusercontent.com/awesome-icons/icons/main/resonicplayer.png"> https://resonic.at/download
 <br>
+[Chroma Audio Scoop Bucket](https://github.com/haidood/scoop-chroma-audio) (Free 64-bit Windows VST3/VST2 audio plugins via Scoop)
+<br>
 Windows Scan (*useful when your printer drivers are not working and old!*) https://apps.microsoft.com/detail/9wzdncrfj3pv?hl=en-US&gl=US
 <br>
 MFPlat.dll & MFReadWrite.dll Media Feature Pack for N Version (an error occurs during installation LgHub)
