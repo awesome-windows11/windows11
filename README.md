@@ -748,6 +748,40 @@ Source: <https://kolbi.cz/blog/2019/01/27/register-a-portable-browser-and-make-i
 
 </details>
 
+<details><summary><b>🔌 Lid Close Action (AC: Do Nothing)</b></summary>
+
+  Keep the laptop running when the lid is closed while it is plugged in. Only the AC value is changed, the behavior on battery (DC) stays as it is.
+
+  > ⚠ Run it **as Administrator**. The tweak is applied to the active power scheme only.
+  > <br>
+  > `0` = do nothing, `1` = sleep, `2` = hibernate, `3` = shut down
+
+  **AC: do nothing**
+
+  ```powershell
+  powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS LIDACTION 0
+  powercfg /setactive SCHEME_CURRENT
+  pause
+  ```
+
+  **Check the current values (AC / DC)**
+
+  ```powershell
+  powercfg /query SCHEME_CURRENT SUB_BUTTONS
+  ```
+
+  **Restore (AC: sleep)**
+
+  ```powershell
+  powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS LIDACTION 1
+  powercfg /setactive SCHEME_CURRENT
+  pause
+  ```
+
+  Full GUIDs: `SUB_BUTTONS` = `4f971e89-eebd-4455-a8de-9e59040e7347`, `LIDACTION` = `5ca83367-6e45-459f-a27b-476b1d01c936`
+
+</details>
+
 ### <h1 align="center">🔗 Links</h1>
 
 Реестр проводника:
