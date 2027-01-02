@@ -63,6 +63,8 @@ Windows Fixer: <https://github.com/99natmar99/Windows-11-Fixer>
 <br>
 Explorer Patcher (Old TaskBar): <https://github.com/valinet/ExplorerPatcher>
 <br>
+Kiro Taskbar (Dynamic Island Notch + Floating Dock, Open Source): <https://github.com/fruyorsan/Kiro>
+<br>
 <https://github.com/undergroundwires/privacy.sexy>
 <br>
 <https://github.com/mikeroyal/Windows-11-Guide>
